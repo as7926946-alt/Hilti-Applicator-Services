@@ -1,0 +1,6 @@
+{
+  "name": "Hilti Applicator Services",
+  "description": "Professional construction application services in Boirdadar, Chhattisgarh. Precision chemical anchoring, rebar fixing, diamond core drilling, and fastening solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
